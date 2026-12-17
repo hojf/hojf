@@ -1,12 +1,21 @@
-# Hi, I'm Jeffery Hou
+Hi, I'm Jeffery Hou
+
 Senior .NET Backend Developer | AIoT & Multi-tenant SaaS Architecture
 
-With over 10 years of experience building enterprise IoT access control systems, including personnel credential, visitor, attendance and consumption platforms.
+I have over 10 years of .NET backend development experience across e-commerce, supply chain, telecom tooling and enterprise IoT access control.
+
+My recent 3+ years focus on building enterprise IoT card & access control systems, including personnel credential, visitor, attendance and consumption platforms.
 
 ### My Focus
 - ASP.NET Core / C# backend development
 - Multi-tenant data isolation & SaaS architecture design
 - Message queue, high availability, database abstraction
 - REST API integration, system reliability & IoT workflow
+
+Experience overview:
+- E-commerce backend development: 2 years
+- Telecom tooling: 3 years, base station management and quality inspection systems
+- Supply chain system development: 2 years
+- AIoT access control & card platform: 3+ years
 
 🔗 Upwork: https://www.upwork.com/freelancers/~017c596952dd9eab6d
