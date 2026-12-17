@@ -4,7 +4,7 @@ Senior .NET Backend Developer | AIoT & Multi-tenant SaaS Architecture
 
 I have over 10 years of .NET backend development experience across e-commerce, supply chain, telecom tooling and enterprise IoT access control.
 
-My recent 3+ years focus on building enterprise IoT card & access control systems, including personnel credential, visitor, attendance and consumption platforms.
+For the past 3+ years, I have been building enterprise IoT card and access control platforms, covering personnel credential, visitor, attendance and consumption scenarios.
 
 ## My Focus
 - ASP.NET Core / C# backend development
@@ -12,7 +12,7 @@ My recent 3+ years focus on building enterprise IoT card & access control system
 - Message queue, high availability, database abstraction
 - REST API integration, system reliability & IoT workflow
 
-Experience overview:
+## Experience overview
 - E-commerce backend development: 2 years
 - Telecom tooling: 3 years, base station management and quality inspection systems
 - Supply chain system development: 2 years
