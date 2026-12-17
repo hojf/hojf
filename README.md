@@ -6,7 +6,7 @@ I have over 10 years of .NET backend development experience across e-commerce, s
 
 My recent 3+ years focus on building enterprise IoT card & access control systems, including personnel credential, visitor, attendance and consumption platforms.
 
-### My Focus
+## My Focus
 - ASP.NET Core / C# backend development
 - Multi-tenant data isolation & SaaS architecture design
 - Message queue, high availability, database abstraction
@@ -17,5 +17,8 @@ Experience overview:
 - Telecom tooling: 3 years, base station management and quality inspection systems
 - Supply chain system development: 2 years
 - AIoT access control & card platform: 3+ years
-
+  
+## Contact
+- 📧 Gmail: [feng20102174@gmail.com](mailto:feng20102174@gmail.com)
+- 📧 163: [feng20102174@163.com](mailto:feng20102174@163.com)
 🔗 Upwork: https://www.upwork.com/freelancers/~017c596952dd9eab6d
